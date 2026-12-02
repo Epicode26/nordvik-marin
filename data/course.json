@@ -1,0 +1,3263 @@
+{
+ "version": 1,
+ "langs": [
+  "es",
+  "nn",
+  "en"
+ ],
+ "phrases": {
+  "hola": {
+   "id": "hola",
+   "es": "Hola, buenos días.",
+   "nn": "Hei, god morgon.",
+   "en": "Hi, good morning.",
+   "spk": "f",
+   "vocab": {
+    "es": "días",
+    "nn": "morgon",
+    "en": "morning"
+   },
+   "note": {
+    "nn": "«Buenos días» seier ein fram til kl. 12. Ordrett: «gode dagar».",
+    "en": "«Buenos días» is used until noon. Literally: “good days”.",
+    "es": "«Buenos días» se usa hasta el mediodía."
+   }
+  },
+  "tardes": {
+   "id": "tardes",
+   "es": "Buenas tardes.",
+   "nn": "God ettermiddag.",
+   "en": "Good afternoon.",
+   "spk": "m",
+   "vocab": {
+    "es": "tardes",
+    "nn": "ettermiddag",
+    "en": "afternoon"
+   },
+   "note": {
+    "nn": "«Buenas tardes» frå kl. 12 til det blir mørkt.",
+    "en": "«Buenas tardes» from noon until it gets dark.",
+    "es": "«Buenas tardes» desde el mediodía hasta que oscurece."
+   }
+  },
+  "noches": {
+   "id": "noches",
+   "es": "Buenas noches.",
+   "nn": "God kveld.",
+   "en": "Good evening.",
+   "spk": "f",
+   "vocab": {
+    "es": "noches",
+    "nn": "kveld",
+    "en": "evening"
+   },
+   "note": {
+    "nn": "«Buenas noches» tyder både «god kveld» og «god natt».",
+    "en": "«Buenas noches» means both “good evening” and “good night”.",
+    "es": "«Buenas noches» sirve para saludar y para despedirse en la noche."
+   }
+  },
+  "comoesta": {
+   "id": "comoesta",
+   "es": "¿Cómo está usted?",
+   "nn": "Korleis har du det?",
+   "en": "How are you?",
+   "spk": "m",
+   "vocab": {
+    "es": "cómo",
+    "nn": "korleis",
+    "en": "how"
+   },
+   "note": {
+    "nn": "«Usted» er den høflege forma, til vaksne du ikkje kjenner.",
+    "en": "«Usted» is the polite “you”, for adults you don’t know.",
+    "es": "«Usted» es la forma amable para adultos que no conoces."
+   }
+  },
+  "biengracias": {
+   "id": "biengracias",
+   "es": "Muy bien, gracias. ¿Y usted?",
+   "nn": "Berre bra, takk. Og du?",
+   "en": "Very well, thanks. And you?",
+   "spk": "f",
+   "vocab": {
+    "es": "gracias",
+    "nn": "takk",
+    "en": "thanks"
+   }
+  },
+  "chao": {
+   "id": "chao",
+   "es": "Adiós, ¡hasta luego!",
+   "nn": "Ha det, vi sjåast!",
+   "en": "Bye, see you later!",
+   "spk": "f",
+   "vocab": {
+    "es": "luego",
+    "nn": null,
+    "en": "later"
+   }
+  },
+  "mellamo": {
+   "id": "mellamo",
+   "es": "Me llamo Ana.",
+   "nn": "Eg heiter Ana.",
+   "en": "My name is Ana.",
+   "spk": "f",
+   "vocab": {
+    "es": "llamo",
+    "nn": "heiter",
+    "en": "name"
+   },
+   "note": {
+    "nn": "Ordrett: «eg kallar meg Ana».",
+    "en": "Literally: “I call myself Ana”.",
+    "es": "También puedes decir «Soy Ana»."
+   }
+  },
+  "comotellamas": {
+   "id": "comotellamas",
+   "es": "¿Cómo te llamas?",
+   "nn": "Kva heiter du?",
+   "en": "What’s your name?",
+   "spk": "m",
+   "vocab": {
+    "es": "llamas",
+    "nn": "heiter",
+    "en": "name"
+   },
+   "note": {
+    "nn": "«Tú» (te) brukar ein med born og vener; «usted» med vaksne ein ikkje kjenner.",
+    "en": "«Tú» (te) is for kids and friends; «usted» for adults you don’t know.",
+    "es": "«Tú» con niños y amigos; «usted» con adultos que no conoces."
+   }
+  },
+  "muchogusto": {
+   "id": "muchogusto",
+   "es": "Mucho gusto.",
+   "nn": "Hyggjeleg å helse på deg.",
+   "en": "Nice to meet you.",
+   "spk": "m",
+   "note": {
+    "nn": "«Mucho gusto» er trygt å seie til alle når de møtest første gong.",
+    "en": "«Mucho gusto» is a safe thing to say to anyone you meet for the first time.",
+    "es": "«Mucho gusto» sirve para todos y no cambia."
+   }
+  },
+  "dedonde": {
+   "id": "dedonde",
+   "es": "¿De dónde eres?",
+   "nn": "Kvar kjem du frå?",
+   "en": "Where are you from?",
+   "spk": "m",
+   "vocab": {
+    "es": "dónde",
+    "nn": "kvar",
+    "en": "where"
+   },
+   "note": {
+    "nn": "Spørjeord har aksent: dónde, cómo, qué.",
+    "en": "Question words carry an accent: dónde, cómo, qué.",
+    "es": "Las palabras de pregunta llevan tilde: dónde, cómo, qué."
+   }
+  },
+  "soynoruega": {
+   "id": "soynoruega",
+   "es": "Soy de Noruega.",
+   "nn": "Eg er frå Noreg.",
+   "en": "I’m from Norway.",
+   "spk": "f",
+   "vocab": {
+    "es": "Noruega",
+    "nn": "Noreg",
+    "en": "Norway"
+   }
+  },
+  "soychile": {
+   "id": "soychile",
+   "es": "Yo soy de Chile.",
+   "nn": "Eg er frå Chile.",
+   "en": "I’m from Chile.",
+   "spk": "m"
+  },
+  "noentiendo": {
+   "id": "noentiendo",
+   "es": "Perdón, no entiendo.",
+   "nn": "Orsak, eg forstår ikkje.",
+   "en": "Sorry, I don’t understand.",
+   "spk": "f",
+   "vocab": {
+    "es": "entiendo",
+    "nn": "forstår",
+    "en": "understand"
+   },
+   "note": {
+    "nn": "«No» før verbet gjer setninga nektande: no entiendo = eg forstår ikkje.",
+    "en": "Put «no» before the verb to make it negative: no entiendo = I don’t understand.",
+    "es": "El «no» va antes del verbo."
+   }
+  },
+  "despacio": {
+   "id": "despacio",
+   "es": "¿Puede hablar más despacio, por favor?",
+   "nn": "Kan du snakke litt saktare?",
+   "en": "Can you speak more slowly, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "despacio",
+    "nn": "saktare",
+    "en": "slowly"
+   },
+   "note": {
+    "nn": "«Por favor» = ver så snill. Det gjer alt meir høfleg.",
+    "en": "«Por favor» = please. It makes everything kinder.",
+    "es": "«Por favor» hace cualquier pedido más amable."
+   }
+  },
+  "repetir": {
+   "id": "repetir",
+   "es": "¿Puede repetir, por favor?",
+   "nn": "Kan du seie det ein gong til?",
+   "en": "Could you say that again, please?",
+   "spk": "f"
+  },
+  "significa": {
+   "id": "significa",
+   "es": "¿Qué significa esta palabra?",
+   "nn": "Kva tyder dette ordet?",
+   "en": "What does this word mean?",
+   "spk": "f",
+   "vocab": {
+    "es": "palabra",
+    "nn": "ordet",
+    "en": "word"
+   }
+  },
+  "aprendiendo": {
+   "id": "aprendiendo",
+   "es": "Estoy aprendiendo.",
+   "nn": "Eg held på å lære.",
+   "en": "I’m learning.",
+   "spk": "f",
+   "vocab": {
+    "es": "aprendiendo",
+    "nn": "lære",
+    "en": "learning"
+   },
+   "note": {
+    "nn": "«Estoy aprendiendo» = eg held på å lære no. Folk blir glade når du prøver!",
+    "en": "«Estoy aprendiendo» = I’m learning right now. People love it when you try!",
+    "es": "La gente se alegra cuando ve que lo intentas."
+   }
+  },
+  "claroayudo": {
+   "id": "claroayudo",
+   "es": "¡Claro! Te ayudo.",
+   "nn": "Sjølvsagt! Eg hjelper deg.",
+   "en": "Of course! I’ll help you.",
+   "spk": "m"
+  },
+  "mama": {
+   "id": "mama",
+   "es": "Ella es mi mamá.",
+   "nn": "Dette er mamma.",
+   "en": "This is my mom.",
+   "spk": "f",
+   "vocab": {
+    "es": "mamá",
+    "nn": "mamma",
+    "en": "mom"
+   }
+  },
+  "hermano": {
+   "id": "hermano",
+   "es": "Él es mi hermano.",
+   "nn": "Dette er bror min.",
+   "en": "This is my brother.",
+   "spk": "f",
+   "vocab": {
+    "es": "hermano",
+    "nn": "bror",
+    "en": "brother"
+   }
+  },
+  "cuantosanos": {
+   "id": "cuantosanos",
+   "es": "¿Cuántos años tienes?",
+   "nn": "Kor gammal er du?",
+   "en": "How old are you?",
+   "spk": "m",
+   "note": {
+    "nn": "På spansk «har» du år: tengo siete años = eg har sju år.",
+    "en": "In Spanish you “have” years: tengo siete años = I have seven years.",
+    "es": "La edad se dice con «tener»."
+   }
+  },
+  "sieteanos": {
+   "id": "sieteanos",
+   "es": "Tengo siete años.",
+   "nn": "Eg er sju år.",
+   "en": "I’m seven years old.",
+   "spk": "f",
+   "vocab": {
+    "es": "años",
+    "nn": "år",
+    "en": "years"
+   },
+   "note": {
+    "nn": "På spansk seier ein «eg har sju år», ikkje «eg er».",
+    "en": "Spanish says “I have seven years”, not “I am”.",
+    "es": "Decimos «tengo», no «soy»."
+   }
+  },
+  "amigos": {
+   "id": "amigos",
+   "es": "Somos amigos.",
+   "nn": "Vi er vener.",
+   "en": "We are friends.",
+   "spk": "f",
+   "vocab": {
+    "es": "amigos",
+    "nn": "vener",
+    "en": "friends"
+   }
+  },
+  "quebueno": {
+   "id": "quebueno",
+   "es": "¡Qué lindo nombre!",
+   "nn": "For eit fint namn!",
+   "en": "What a lovely name!",
+   "spk": "m"
+  },
+  "mesa": {
+   "id": "mesa",
+   "es": "Una mesa para tres, por favor.",
+   "nn": "Eit bord til tre, takk.",
+   "en": "A table for three, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "mesa",
+    "nn": "bord",
+    "en": "table"
+   }
+  },
+  "menu": {
+   "id": "menu",
+   "es": "¿Me trae el menú, por favor?",
+   "nn": "Kan eg få menyen, takk?",
+   "en": "Could I have the menu, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "menú",
+    "nn": "menyen",
+    "en": "menu"
+   },
+   "note": {
+    "nn": "«¿Me trae…?» = «kan du kome med …?». Høfleg og vanleg på restaurant.",
+    "en": "«¿Me trae…?» = “could you bring me…?”. Polite and common.",
+    "es": "«¿Me trae…?» es una forma amable de pedir."
+   }
+  },
+  "libre": {
+   "id": "libre",
+   "es": "¿Esta mesa está libre?",
+   "nn": "Er dette bordet ledig?",
+   "en": "Is this table free?",
+   "spk": "f",
+   "vocab": {
+    "es": "libre",
+    "nn": "ledig",
+    "en": "free"
+   }
+  },
+  "pasen": {
+   "id": "pasen",
+   "es": "Claro, pasen por aquí.",
+   "nn": "Sjølvsagt, kom denne vegen.",
+   "en": "Of course, come this way.",
+   "spk": "m",
+   "vocab": {
+    "es": "aquí",
+    "nn": null,
+    "en": null
+   },
+   "note": {
+    "nn": "«Pasen» er fleirtal (ustedes). I Latin-Amerika brukar ein «ustedes» for «de», aldri «vosotros».",
+    "en": "«Pasen» is plural (ustedes). Latin America uses «ustedes» for “you all”, never «vosotros».",
+    "es": "En Latinoamérica usamos «ustedes», no «vosotros»."
+   }
+  },
+  "bano": {
+   "id": "bano",
+   "es": "¿Dónde está el baño?",
+   "nn": "Kvar er toalettet?",
+   "en": "Where is the restroom?",
+   "spk": "f",
+   "vocab": {
+    "es": "baño",
+    "nn": "toalettet",
+    "en": "restroom"
+   }
+  },
+  "agua": {
+   "id": "agua",
+   "es": "¿Me da un vaso de agua, por favor?",
+   "nn": "Kan eg få eit glas vatn, takk?",
+   "en": "Can I have a glass of water, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "agua",
+    "nn": "vatn",
+    "en": "water"
+   }
+  },
+  "jugo": {
+   "id": "jugo",
+   "es": "Quisiera un jugo de naranja.",
+   "nn": "Eg vil gjerne ha ein appelsinjus.",
+   "en": "I’d like an orange juice.",
+   "spk": "f",
+   "vocab": {
+    "es": "jugo",
+    "nn": null,
+    "en": "juice"
+   },
+   "note": {
+    "nn": "«Jugo» i Latin-Amerika; i Spania seier dei «zumo». «Quisiera» er ei høfleg form av «vil».",
+    "en": "«Jugo» in Latin America; in Spain they say «zumo». «Quisiera» is a polite “I’d like”.",
+    "es": "En España dicen «zumo». «Quisiera» es muy amable."
+   }
+  },
+  "chocolate": {
+   "id": "chocolate",
+   "es": "Un chocolate caliente, por favor.",
+   "nn": "Ein varm sjokolade, takk.",
+   "en": "A hot chocolate, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "caliente",
+    "nn": "varm",
+    "en": "hot"
+   },
+   "note": {
+    "nn": "Adjektivet kjem etter: chocolate caliente.",
+    "en": "The adjective goes after: chocolate caliente.",
+    "es": "El adjetivo va después del sustantivo."
+   }
+  },
+  "hielo": {
+   "id": "hielo",
+   "es": "Sin hielo, por favor.",
+   "nn": "Utan is, takk.",
+   "en": "No ice, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "hielo",
+    "nn": "is",
+    "en": "ice"
+   }
+  },
+  "algomas": {
+   "id": "algomas",
+   "es": "¿Algo más?",
+   "nn": "Noko meir?",
+   "en": "Anything else?",
+   "spk": "m"
+  },
+  "nadamas": {
+   "id": "nadamas",
+   "es": "Nada más, gracias.",
+   "nn": "Det er alt, takk.",
+   "en": "That’s all, thanks.",
+   "spk": "f"
+  },
+  "vanapedir": {
+   "id": "vanapedir",
+   "es": "¿Qué van a pedir?",
+   "nn": "Kva vil de bestille?",
+   "en": "What would you like to order?",
+   "spk": "m",
+   "vocab": {
+    "es": "pedir",
+    "nn": "bestille",
+    "en": "order"
+   }
+  },
+  "sopa": {
+   "id": "sopa",
+   "es": "Para mí, la sopa de verduras.",
+   "nn": "Eg tek grønsaksuppa.",
+   "en": "I’ll have the vegetable soup.",
+   "spk": "f",
+   "vocab": {
+    "es": "sopa",
+    "nn": null,
+    "en": "soup"
+   },
+   "note": {
+    "nn": "«Para mí…» = «til meg …». Ein enkel måte å bestille på.",
+    "en": "«Para mí…» = “for me…”. An easy way to order.",
+    "es": "«Para mí…» es la forma más fácil de pedir."
+   }
+  },
+  "pollo": {
+   "id": "pollo",
+   "es": "Quisiera pollo con arroz.",
+   "nn": "Eg vil gjerne ha kylling med ris.",
+   "en": "I’d like chicken with rice.",
+   "spk": "f",
+   "vocab": {
+    "es": "arroz",
+    "nn": "ris",
+    "en": "rice"
+   }
+  },
+  "alergia": {
+   "id": "alergia",
+   "es": "Tengo alergia a las nueces.",
+   "nn": "Eg er allergisk mot nøtter.",
+   "en": "I’m allergic to nuts.",
+   "spk": "f",
+   "vocab": {
+    "es": "nueces",
+    "nn": "nøtter",
+    "en": "nuts"
+   },
+   "note": {
+    "nn": "Viktig setning! «Tengo alergia a…» passar for alle, både gutar og jenter.",
+    "en": "Important sentence! «Tengo alergia a…» works for everyone.",
+    "es": "Frase importante: «Tengo alergia a…»."
+   }
+  },
+  "sincarne": {
+   "id": "sincarne",
+   "es": "¿Tiene un plato sin carne?",
+   "nn": "Har de ein rett utan kjøt?",
+   "en": "Do you have a dish without meat?",
+   "spk": "f",
+   "vocab": {
+    "es": "carne",
+    "nn": "kjøt",
+    "en": "meat"
+   }
+  },
+  "rico": {
+   "id": "rico",
+   "es": "¡Está muy rico!",
+   "nn": "Dette smakar veldig godt!",
+   "en": "This is delicious!",
+   "spk": "f",
+   "note": {
+    "nn": "«Rico» om mat = godt på smak.",
+    "en": "«Rico» about food = tasty.",
+    "es": "«Rico» se usa mucho para la comida sabrosa."
+   }
+  },
+  "cuenta": {
+   "id": "cuenta",
+   "es": "La cuenta, por favor.",
+   "nn": "Kan eg få rekninga, takk?",
+   "en": "The check, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "cuenta",
+    "nn": "rekninga",
+    "en": "check"
+   }
+  },
+  "tarjeta": {
+   "id": "tarjeta",
+   "es": "¿Puedo pagar con tarjeta?",
+   "nn": "Kan eg betale med kort?",
+   "en": "Can I pay by card?",
+   "spk": "f",
+   "vocab": {
+    "es": "tarjeta",
+    "nn": "kort",
+    "en": "card"
+   }
+  },
+  "efectivo": {
+   "id": "efectivo",
+   "es": "Pago en efectivo.",
+   "nn": "Eg betaler kontant.",
+   "en": "I’ll pay in cash.",
+   "spk": "f",
+   "vocab": {
+    "es": "efectivo",
+    "nn": "kontant",
+    "en": "cash"
+   }
+  },
+  "todorico": {
+   "id": "todorico",
+   "es": "Todo estuvo muy rico, gracias.",
+   "nn": "Alt smakte veldig godt, takk.",
+   "en": "Everything was delicious, thank you.",
+   "spk": "f",
+   "vocab": {
+    "es": "todo",
+    "nn": "alt",
+    "en": "everything"
+   }
+  },
+  "buendia": {
+   "id": "buendia",
+   "es": "¡Que tenga un buen día!",
+   "nn": "Ha ein fin dag!",
+   "en": "Have a nice day!",
+   "spk": "m",
+   "vocab": {
+    "es": "día",
+    "nn": "dag",
+    "en": "day"
+   }
+  },
+  "claroaqui": {
+   "id": "claroaqui",
+   "es": "Claro, aquí tiene.",
+   "nn": "Sjølvsagt, vær så god.",
+   "en": "Of course, here you go.",
+   "spk": "m"
+  },
+  "parada": {
+   "id": "parada",
+   "es": "¿Dónde está la parada de autobús?",
+   "nn": "Kvar er busshaldeplassen?",
+   "en": "Where is the bus stop?",
+   "spk": "f",
+   "vocab": {
+    "es": "parada",
+    "nn": null,
+    "en": "stop"
+   },
+   "note": {
+    "nn": "«Autobús» forstår alle. I Chile seier dei «micro», i Mexico «camión», i Argentina «colectivo».",
+    "en": "Everyone understands «autobús». Chile: «micro», Mexico: «camión», Argentina: «colectivo».",
+    "es": "«Autobús» se entiende en todas partes."
+   }
+  },
+  "centro": {
+   "id": "centro",
+   "es": "¿Este autobús va al centro?",
+   "nn": "Går denne bussen til sentrum?",
+   "en": "Does this bus go downtown?",
+   "spk": "f",
+   "vocab": {
+    "es": "centro",
+    "nn": "sentrum",
+    "en": "downtown"
+   },
+   "note": {
+    "nn": "a + el = al: «va al centro».",
+    "en": "a + el = al: «va al centro».",
+    "es": "a + el se junta: «al»."
+   }
+  },
+  "boleto": {
+   "id": "boleto",
+   "es": "Un boleto, por favor.",
+   "nn": "Ein billett, takk.",
+   "en": "One ticket, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "boleto",
+    "nn": "billett",
+    "en": "ticket"
+   },
+   "note": {
+    "nn": "«Boleto» i det meste av Latin-Amerika; i Chile òg «pasaje», i Spania «billete».",
+    "en": "«Boleto» in most of Latin America; Chile also says «pasaje», Spain «billete».",
+    "es": "En Chile también se dice «pasaje»."
+   }
+  },
+  "cuestaboleto": {
+   "id": "cuestaboleto",
+   "es": "¿Cuánto cuesta el boleto?",
+   "nn": "Kor mykje kostar billetten?",
+   "en": "How much is the ticket?",
+   "spk": "f",
+   "vocab": {
+    "es": "cuesta",
+    "nn": "kostar",
+    "en": null
+   }
+  },
+  "mebajo": {
+   "id": "mebajo",
+   "es": "Me bajo en la próxima parada.",
+   "nn": "Eg skal av på neste haldeplass.",
+   "en": "I’m getting off at the next stop.",
+   "spk": "f",
+   "vocab": {
+    "es": "próxima",
+    "nn": "neste",
+    "en": "next"
+   }
+  },
+  "siva": {
+   "id": "siva",
+   "es": "Sí, va al centro.",
+   "nn": "Ja, han går til sentrum.",
+   "en": "Yes, it goes downtown.",
+   "spk": "m"
+  },
+  "metro": {
+   "id": "metro",
+   "es": "¿Dónde está la estación de metro?",
+   "nn": "Kvar er T-banestasjonen?",
+   "en": "Where is the subway station?",
+   "spk": "f",
+   "vocab": {
+    "es": "estación",
+    "nn": null,
+    "en": "station"
+   }
+  },
+  "linea": {
+   "id": "linea",
+   "es": "¿Qué línea va al aeropuerto?",
+   "nn": "Kva linje går til flyplassen?",
+   "en": "Which line goes to the airport?",
+   "spk": "f",
+   "vocab": {
+    "es": "aeropuerto",
+    "nn": "flyplassen",
+    "en": "airport"
+   }
+  },
+  "cambiar": {
+   "id": "cambiar",
+   "es": "Tiene que cambiar en la próxima estación.",
+   "nn": "Du må byte på neste stasjon.",
+   "en": "You have to change at the next station.",
+   "spk": "m",
+   "vocab": {
+    "es": "cambiar",
+    "nn": "byte",
+    "en": "change"
+   }
+  },
+  "salida": {
+   "id": "salida",
+   "es": "¿Dónde está la salida?",
+   "nn": "Kvar er utgangen?",
+   "en": "Where is the exit?",
+   "spk": "f",
+   "vocab": {
+    "es": "salida",
+    "nn": "utgangen",
+    "en": "exit"
+   }
+  },
+  "mapa": {
+   "id": "mapa",
+   "es": "¿Tiene un mapa del metro?",
+   "nn": "Har du eit kart over T-banen?",
+   "en": "Do you have a subway map?",
+   "spk": "f",
+   "vocab": {
+    "es": "mapa",
+    "nn": "kart",
+    "en": "map"
+   }
+  },
+  "lineaazul": {
+   "id": "lineaazul",
+   "es": "La línea azul. Es la segunda parada.",
+   "nn": "Den blå linja. Det er andre stopp.",
+   "en": "The blue line. It’s the second stop.",
+   "spk": "m"
+  },
+  "taxi": {
+   "id": "taxi",
+   "es": "Necesito un taxi, por favor.",
+   "nn": "Eg treng ein taxi, takk.",
+   "en": "I need a taxi, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "necesito",
+    "nn": "treng",
+    "en": "need"
+   }
+  },
+  "direccion": {
+   "id": "direccion",
+   "es": "¿Me lleva a esta dirección, por favor?",
+   "nn": "Kan du køyre meg til denne adressa?",
+   "en": "Can you take me to this address, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "dirección",
+    "nn": "adressa",
+    "en": "address"
+   }
+  },
+  "cuantotarda": {
+   "id": "cuantotarda",
+   "es": "¿Cuánto tiempo tarda?",
+   "nn": "Kor lang tid tek det?",
+   "en": "How long does it take?",
+   "spk": "f",
+   "vocab": {
+    "es": "tiempo",
+    "nn": "tid",
+    "en": null
+   }
+  },
+  "aquibien": {
+   "id": "aquibien",
+   "es": "Aquí está bien, gracias.",
+   "nn": "Her er fint, takk.",
+   "en": "Here is fine, thank you.",
+   "spk": "f",
+   "vocab": {
+    "es": "aquí",
+    "nn": "her",
+    "en": "here"
+   }
+  },
+  "cinturon": {
+   "id": "cinturon",
+   "es": "Póngase el cinturón, por favor.",
+   "nn": "Ta på deg beltet, er du snill.",
+   "en": "Please put on your seat belt.",
+   "spk": "m",
+   "vocab": {
+    "es": "cinturón",
+    "nn": "beltet",
+    "en": "belt"
+   }
+  },
+  "diezmin": {
+   "id": "diezmin",
+   "es": "Unos diez minutos.",
+   "nn": "Omtrent ti minutt.",
+   "en": "About ten minutes.",
+   "spk": "m",
+   "vocab": {
+    "es": "minutos",
+    "nn": "minutt",
+    "en": "minutes"
+   }
+  },
+  "comollego": {
+   "id": "comollego",
+   "es": "Disculpe, ¿cómo llego al museo?",
+   "nn": "Orsak, korleis kjem eg til museet?",
+   "en": "Excuse me, how do I get to the museum?",
+   "spk": "f",
+   "vocab": {
+    "es": "museo",
+    "nn": "museet",
+    "en": "museum"
+   },
+   "note": {
+    "nn": "«Disculpe» = orsak, til ein vaksen du ikkje kjenner.",
+    "en": "«Disculpe» = excuse me, to an adult you don’t know.",
+    "es": "«Disculpe» es amable para llamar la atención."
+   }
+  },
+  "derecho": {
+   "id": "derecho",
+   "es": "Siga derecho dos cuadras.",
+   "nn": "Gå rett fram to kvartal.",
+   "en": "Go straight for two blocks.",
+   "spk": "m",
+   "vocab": {
+    "es": "cuadras",
+    "nn": "kvartal",
+    "en": "blocks"
+   },
+   "note": {
+    "nn": "«Cuadra» = kvartal, vanleg i heile Latin-Amerika.",
+    "en": "«Cuadra» = city block, common across Latin America.",
+    "es": "En España dicen «manzana»."
+   }
+  },
+  "derecha": {
+   "id": "derecha",
+   "es": "Doble a la derecha.",
+   "nn": "Ta til høgre.",
+   "en": "Turn right.",
+   "spk": "m",
+   "vocab": {
+    "es": "derecha",
+    "nn": "høgre",
+    "en": "right"
+   },
+   "note": {
+    "nn": "derecha = høgre, izquierda = venstre. «Doble» er vanleg i Latin-Amerika (Spania: «gire»).",
+    "en": "derecha = right, izquierda = left. «Doble» is common in Latin America (Spain: «gire»).",
+    "es": "«Doble» o «gire», las dos se entienden."
+   }
+  },
+  "izquierda": {
+   "id": "izquierda",
+   "es": "Doble a la izquierda en la esquina.",
+   "nn": "Ta til venstre ved hjørnet.",
+   "en": "Turn left at the corner.",
+   "spk": "m",
+   "vocab": {
+    "es": "izquierda",
+    "nn": "venstre",
+    "en": "left"
+   }
+  },
+  "cerca": {
+   "id": "cerca",
+   "es": "Está cerca, a cinco minutos.",
+   "nn": "Det er nært, fem minutt herifrå.",
+   "en": "It’s close, five minutes away.",
+   "spk": "m",
+   "vocab": {
+    "es": "cerca",
+    "nn": "nært",
+    "en": "close"
+   }
+  },
+  "lejos": {
+   "id": "lejos",
+   "es": "¿Está lejos?",
+   "nn": "Er det langt unna?",
+   "en": "Is it far?",
+   "spk": "f",
+   "vocab": {
+    "es": "lejos",
+    "nn": "langt",
+    "en": "far"
+   }
+  },
+  "graciasayuda": {
+   "id": "graciasayuda",
+   "es": "Muchas gracias por su ayuda.",
+   "nn": "Tusen takk for hjelpa.",
+   "en": "Thank you very much for your help.",
+   "spk": "f",
+   "vocab": {
+    "es": "ayuda",
+    "nn": "hjelpa",
+    "en": "help"
+   }
+  },
+  "uno5": {
+   "id": "uno5",
+   "es": "Uno, dos, tres, cuatro, cinco.",
+   "nn": "Ein, to, tre, fire, fem.",
+   "en": "One, two, three, four, five.",
+   "spk": "f",
+   "vocab": {
+    "es": "cuatro",
+    "nn": "fire",
+    "en": "four"
+   }
+  },
+  "seis10": {
+   "id": "seis10",
+   "es": "Seis, siete, ocho, nueve, diez.",
+   "nn": "Seks, sju, åtte, ni, ti.",
+   "en": "Six, seven, eight, nine, ten.",
+   "spk": "f",
+   "vocab": {
+    "es": "ocho",
+    "nn": "åtte",
+    "en": "eight"
+   }
+  },
+  "peras": {
+   "id": "peras",
+   "es": "Quiero dos peras.",
+   "nn": "Eg vil ha to pærer.",
+   "en": "I’d like two pears.",
+   "spk": "f",
+   "vocab": {
+    "es": "dos",
+    "nn": "to",
+    "en": "two"
+   }
+  },
+  "panes": {
+   "id": "panes",
+   "es": "Cinco panes, por favor.",
+   "nn": "Fem brød, takk.",
+   "en": "Five bread rolls, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "cinco",
+    "nn": "fem",
+    "en": "five"
+   }
+  },
+  "huevos": {
+   "id": "huevos",
+   "es": "Seis huevos, por favor.",
+   "nn": "Seks egg, takk.",
+   "en": "Six eggs, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "seis",
+    "nn": "seks",
+    "en": "six"
+   }
+  },
+  "algomasno": {
+   "id": "algomasno",
+   "es": "No, nada más. Gracias.",
+   "nn": "Nei, det var alt. Takk.",
+   "en": "No, that’s all. Thanks.",
+   "spk": "f"
+  },
+  "cuantoesto": {
+   "id": "cuantoesto",
+   "es": "¿Cuánto cuesta esto?",
+   "nn": "Kor mykje kostar dette?",
+   "en": "How much does this cost?",
+   "spk": "f",
+   "vocab": {
+    "es": "esto",
+    "nn": "dette",
+    "en": "this"
+   }
+  },
+  "veinte": {
+   "id": "veinte",
+   "es": "Cuesta veinte pesos.",
+   "nn": "Det kostar tjue pesos.",
+   "en": "It costs twenty pesos.",
+   "spk": "m",
+   "vocab": {
+    "es": "veinte",
+    "nn": "tjue",
+    "en": "twenty"
+   },
+   "note": {
+    "nn": "Peso er pengane i mellom anna Chile, Mexico, Colombia og Argentina.",
+    "en": "The peso is the currency in Chile, Mexico, Colombia, Argentina and more.",
+    "es": "El peso se usa en varios países."
+   }
+  },
+  "caro": {
+   "id": "caro",
+   "es": "Es un poco caro.",
+   "nn": "Det er litt dyrt.",
+   "en": "It’s a bit expensive.",
+   "spk": "f",
+   "vocab": {
+    "es": "caro",
+    "nn": "dyrt",
+    "en": "expensive"
+   }
+  },
+  "barato": {
+   "id": "barato",
+   "es": "¿Tiene algo más barato?",
+   "nn": "Har du noko billegare?",
+   "en": "Do you have anything cheaper?",
+   "spk": "f",
+   "vocab": {
+    "es": "barato",
+    "nn": "billegare",
+    "en": "cheaper"
+   },
+   "note": {
+    "nn": "«Más barato» = billegare. «Más» + adjektiv = meir.",
+    "en": "«Más barato» = cheaper. «Más» + adjective = more.",
+    "es": "«Más» + adjetivo para comparar."
+   }
+  },
+  "cien": {
+   "id": "cien",
+   "es": "Son cien pesos en total.",
+   "nn": "Det blir hundre pesos til saman.",
+   "en": "That’s one hundred pesos in total.",
+   "spk": "m",
+   "vocab": {
+    "es": "cien",
+    "nn": "hundre",
+    "en": "hundred"
+   }
+  },
+  "pan": {
+   "id": "pan",
+   "es": "¿Tiene pan?",
+   "nn": "Har de brød?",
+   "en": "Do you have bread?",
+   "spk": "f",
+   "vocab": {
+    "es": "pan",
+    "nn": "brød",
+    "en": "bread"
+   }
+  },
+  "leche": {
+   "id": "leche",
+   "es": "¿Dónde está la leche?",
+   "nn": "Kvar er mjølka?",
+   "en": "Where is the milk?",
+   "spk": "f",
+   "vocab": {
+    "es": "leche",
+    "nn": "mjølka",
+    "en": "milk"
+   }
+  },
+  "fondo": {
+   "id": "fondo",
+   "es": "Está al fondo, a la derecha.",
+   "nn": "Den står bakerst, til høgre.",
+   "en": "It’s at the back, on the right.",
+   "spk": "m",
+   "vocab": {
+    "es": "fondo",
+    "nn": "bakerst",
+    "en": "back"
+   }
+  },
+  "bolsa": {
+   "id": "bolsa",
+   "es": "¿Me da una bolsa, por favor?",
+   "nn": "Kan eg få ein pose, takk?",
+   "en": "Can I have a bag, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "bolsa",
+    "nn": "pose",
+    "en": "bag"
+   }
+  },
+  "manzanas": {
+   "id": "manzanas",
+   "es": "Un kilo de manzanas, por favor.",
+   "nn": "Eit kilo eple, takk.",
+   "en": "A kilo of apples, please.",
+   "spk": "f",
+   "vocab": {
+    "es": "manzanas",
+    "nn": "eple",
+    "en": "apples"
+   }
+  },
+  "sitenemos": {
+   "id": "sitenemos",
+   "es": "Sí, tenemos pan fresco.",
+   "nn": "Ja, vi har ferskt brød.",
+   "en": "Yes, we have fresh bread.",
+   "spk": "m",
+   "vocab": {
+    "es": "fresco",
+    "nn": "ferskt",
+    "en": "fresh"
+   }
+  },
+  "mirando": {
+   "id": "mirando",
+   "es": "Solo estoy mirando, gracias.",
+   "nn": "Eg ser berre, takk.",
+   "en": "I’m just looking, thanks.",
+   "spk": "f",
+   "vocab": {
+    "es": "mirando",
+    "nn": null,
+    "en": "looking"
+   }
+  },
+  "talla": {
+   "id": "talla",
+   "es": "¿Tiene esta camiseta en otra talla?",
+   "nn": "Har du denne t-skjorta i ein annan storleik?",
+   "en": "Do you have this T-shirt in another size?",
+   "spk": "f",
+   "vocab": {
+    "es": "talla",
+    "nn": "storleik",
+    "en": "size"
+   }
+  },
+  "probarme": {
+   "id": "probarme",
+   "es": "¿Dónde puedo probarme esto?",
+   "nn": "Kvar kan eg prøve dette?",
+   "en": "Where can I try this on?",
+   "spk": "f",
+   "vocab": {
+    "es": "probarme",
+    "nn": "prøve",
+    "en": "try"
+   },
+   "note": {
+    "nn": "«Probarse» = prøve på seg (klede).",
+    "en": "«Probarse» = to try on (clothes).",
+    "es": "«Probarse» es ponerse la ropa para ver si queda bien."
+   }
+  },
+  "mellevo": {
+   "id": "mellevo",
+   "es": "Me lo llevo.",
+   "nn": "Eg tek den.",
+   "en": "I’ll take it.",
+   "spk": "f",
+   "note": {
+    "nn": "Ordrett: «eg tek han med meg». Typisk når du bestemmer deg for å kjøpe.",
+    "en": "Literally: “I take it with me”. What you say when you decide to buy.",
+    "es": "Se dice al decidir comprar algo."
+   }
+  },
+  "azul": {
+   "id": "azul",
+   "es": "¿La tiene en azul?",
+   "nn": "Har du den i blått?",
+   "en": "Do you have it in blue?",
+   "spk": "f",
+   "vocab": {
+    "es": "azul",
+    "nn": "blått",
+    "en": "blue"
+   }
+  },
+  "regalo": {
+   "id": "regalo",
+   "es": "Es un regalo para mi abuela.",
+   "nn": "Det er ei gåve til bestemor mi.",
+   "en": "It’s a gift for my grandma.",
+   "spk": "f",
+   "vocab": {
+    "es": "regalo",
+    "nn": "gåve",
+    "en": "gift"
+   }
+  },
+  "ayudoalgo": {
+   "id": "ayudoalgo",
+   "es": "Hola, ¿le puedo ayudar en algo?",
+   "nn": "Hei, kan eg hjelpe deg med noko?",
+   "en": "Hi, can I help you with anything?",
+   "spk": "m"
+  },
+  "cabeza": {
+   "id": "cabeza",
+   "es": "Me duele la cabeza.",
+   "nn": "Eg har vondt i hovudet.",
+   "en": "I have a headache.",
+   "spk": "f",
+   "vocab": {
+    "es": "cabeza",
+    "nn": "hovudet",
+    "en": null
+   },
+   "note": {
+    "nn": "«Me duele…» = «det gjer vondt i …». Me duele la cabeza / el estómago.",
+    "en": "«Me duele…» = “… hurts”. Me duele la cabeza / el estómago.",
+    "es": "«Me duele» + la parte del cuerpo."
+   }
+  },
+  "estomago": {
+   "id": "estomago",
+   "es": "Me duele el estómago.",
+   "nn": "Eg har vondt i magen.",
+   "en": "I have a stomachache.",
+   "spk": "f",
+   "vocab": {
+    "es": "estómago",
+    "nn": "magen",
+    "en": null
+   }
+  },
+  "fiebre": {
+   "id": "fiebre",
+   "es": "Tengo fiebre.",
+   "nn": "Eg har feber.",
+   "en": "I have a fever.",
+   "spk": "f",
+   "vocab": {
+    "es": "fiebre",
+    "nn": "feber",
+    "en": "fever"
+   }
+  },
+  "frio": {
+   "id": "frio",
+   "es": "Tengo frío.",
+   "nn": "Eg frys.",
+   "en": "I’m cold.",
+   "spk": "f",
+   "vocab": {
+    "es": "frío",
+    "nn": null,
+    "en": "cold"
+   },
+   "note": {
+    "nn": "På spansk «har» du kulde: tengo frío, tengo calor.",
+    "en": "In Spanish you “have” cold: tengo frío, tengo calor.",
+    "es": "Se dice «tengo frío», no «estoy frío»."
+   }
+  },
+  "sueno": {
+   "id": "sueno",
+   "es": "Tengo sueño.",
+   "nn": "Eg er trøytt.",
+   "en": "I’m sleepy.",
+   "spk": "f",
+   "vocab": {
+    "es": "sueño",
+    "nn": null,
+    "en": "sleepy"
+   }
+  },
+  "mejor": {
+   "id": "mejor",
+   "es": "Ya me siento mejor.",
+   "nn": "No kjenner eg meg betre.",
+   "en": "I feel better now.",
+   "spk": "f",
+   "vocab": {
+    "es": "mejor",
+    "nn": "betre",
+    "en": "better"
+   }
+  },
+  "quetepasa": {
+   "id": "quetepasa",
+   "es": "¿Qué te pasa?",
+   "nn": "Kva er det som er gale?",
+   "en": "What’s wrong?",
+   "spk": "m"
+  },
+  "farmacia": {
+   "id": "farmacia",
+   "es": "¿Hay una farmacia cerca?",
+   "nn": "Er det eit apotek i nærleiken?",
+   "en": "Is there a pharmacy nearby?",
+   "spk": "f",
+   "vocab": {
+    "es": "farmacia",
+    "nn": "apotek",
+    "en": "pharmacy"
+   }
+  },
+  "tos": {
+   "id": "tos",
+   "es": "¿Tiene algo para la tos?",
+   "nn": "Har du noko mot hoste?",
+   "en": "Do you have something for a cough?",
+   "spk": "f",
+   "vocab": {
+    "es": "tos",
+    "nn": "hoste",
+    "en": "cough"
+   }
+  },
+  "curitas": {
+   "id": "curitas",
+   "es": "Necesito unas curitas.",
+   "nn": "Eg treng plaster.",
+   "en": "I need some band-aids.",
+   "spk": "f",
+   "vocab": {
+    "es": "curitas",
+    "nn": "plaster",
+    "en": "band-aids"
+   },
+   "note": {
+    "nn": "«Curitas» er vanleg i Latin-Amerika; i Spania «tiritas».",
+    "en": "«Curitas» is common in Latin America; Spain says «tiritas».",
+    "es": "En España dicen «tiritas»."
+   }
+  },
+  "cucharada": {
+   "id": "cucharada",
+   "es": "Tome una cucharada dos veces al día.",
+   "nn": "Ta ei skei to gonger om dagen.",
+   "en": "Take one spoonful twice a day.",
+   "spk": "f",
+   "vocab": {
+    "es": "día",
+    "nn": "dagen",
+    "en": "day"
+   }
+  },
+  "receta": {
+   "id": "receta",
+   "es": "¿Necesito receta?",
+   "nn": "Treng eg resept?",
+   "en": "Do I need a prescription?",
+   "spk": "f",
+   "vocab": {
+    "es": "receta",
+    "nn": "resept",
+    "en": "prescription"
+   }
+  },
+  "mejorese": {
+   "id": "mejorese",
+   "es": "¡Que se mejore pronto!",
+   "nn": "God betring!",
+   "en": "Get well soon!",
+   "spk": "f"
+  },
+  "ayudar": {
+   "id": "ayudar",
+   "es": "¿Me puede ayudar, por favor?",
+   "nn": "Kan du hjelpe meg, er du snill?",
+   "en": "Can you help me, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "ayudar",
+    "nn": "hjelpe",
+    "en": "help"
+   }
+  },
+  "meperdi": {
+   "id": "meperdi",
+   "es": "Me perdí. ¿Dónde estoy?",
+   "nn": "Eg har gått meg vill. Kvar er eg?",
+   "en": "I’m lost. Where am I?",
+   "spk": "f",
+   "vocab": {
+    "es": "perdí",
+    "nn": null,
+    "en": "lost"
+   },
+   "note": {
+    "nn": "«Me perdí» er lik for alle. Bra å kunne!",
+    "en": "«Me perdí» is the same for everyone. Good to know!",
+    "es": "«Me perdí» sirve para todos."
+   }
+  },
+  "nomama": {
+   "id": "nomama",
+   "es": "No encuentro a mi mamá.",
+   "nn": "Eg finn ikkje mamma.",
+   "en": "I can’t find my mom.",
+   "spk": "f",
+   "vocab": {
+    "es": "encuentro",
+    "nn": "finn",
+    "en": "find"
+   }
+  },
+  "nopreocupes": {
+   "id": "nopreocupes",
+   "es": "No te preocupes, te vamos a ayudar.",
+   "nn": "Ikkje ver redd, vi skal hjelpe deg.",
+   "en": "Don’t worry, we’ll help you.",
+   "spk": "m"
+  },
+  "numeropapa": {
+   "id": "numeropapa",
+   "es": "Este es el número de mi papá.",
+   "nn": "Dette er telefonnummeret til pappa.",
+   "en": "This is my dad’s phone number.",
+   "spk": "f",
+   "vocab": {
+    "es": "papá",
+    "nn": "pappa",
+    "en": null
+   }
+  },
+  "hospital": {
+   "id": "hospital",
+   "es": "¿Dónde está el hospital?",
+   "nn": "Kvar er sjukehuset?",
+   "en": "Where is the hospital?",
+   "spk": "f",
+   "vocab": {
+    "es": "hospital",
+    "nn": "sjukehuset",
+    "en": "hospital"
+   }
+  },
+  "cita": {
+   "id": "cita",
+   "es": "Tengo una cita con el doctor.",
+   "nn": "Eg har time hos legen.",
+   "en": "I have an appointment with the doctor.",
+   "spk": "f",
+   "vocab": {
+    "es": "doctor",
+    "nn": "legen",
+    "en": "doctor"
+   }
+  },
+  "ayer": {
+   "id": "ayer",
+   "es": "Me siento mal desde ayer.",
+   "nn": "Eg har vore sjuk sidan i går.",
+   "en": "I’ve felt sick since yesterday.",
+   "spk": "f",
+   "vocab": {
+    "es": "ayer",
+    "nn": null,
+    "en": "yesterday"
+   }
+  },
+  "boca": {
+   "id": "boca",
+   "es": "Abra la boca, por favor.",
+   "nn": "Opne munnen, er du snill.",
+   "en": "Open your mouth, please.",
+   "spk": "m",
+   "vocab": {
+    "es": "boca",
+    "nn": "munnen",
+    "en": "mouth"
+   }
+  },
+  "respire": {
+   "id": "respire",
+   "es": "Respire hondo.",
+   "nn": "Pust djupt.",
+   "en": "Take a deep breath.",
+   "spk": "m"
+  },
+  "resfriado": {
+   "id": "resfriado",
+   "es": "No es nada grave, solo es un resfriado.",
+   "nn": "Det er ikkje noko alvorleg, berre ei forkjøling.",
+   "en": "It’s nothing serious, just a cold.",
+   "spk": "m",
+   "vocab": {
+    "es": "resfriado",
+    "nn": "forkjøling",
+    "en": null
+   },
+   "note": {
+    "nn": "«Resfriado» forstår alle. I nokre land seier dei «catarro» eller «gripa».",
+    "en": "Everyone understands «resfriado». Some countries say «catarro» or «gripa».",
+    "es": "También se dice «catarro» o «gripa»."
+   }
+  },
+  "reserva": {
+   "id": "reserva",
+   "es": "Buenas tardes, tengo una reserva.",
+   "nn": "God ettermiddag, eg har ei bestilling.",
+   "en": "Good afternoon, I have a reservation.",
+   "spk": "f",
+   "vocab": {
+    "es": "reserva",
+    "nn": "bestilling",
+    "en": "reservation"
+   }
+  },
+  "aquien": {
+   "id": "aquien",
+   "es": "¿A nombre de quién?",
+   "nn": "Kva namn står bestillinga på?",
+   "en": "What name is it under?",
+   "spk": "m"
+  },
+  "nombre": {
+   "id": "nombre",
+   "es": "Está a nombre de Ana Berg.",
+   "nn": "Bestillinga er på namnet Ana Berg.",
+   "en": "It’s under the name Ana Berg.",
+   "spk": "f",
+   "vocab": {
+    "es": "nombre",
+    "nn": "namnet",
+    "en": "name"
+   }
+  },
+  "dosnoches": {
+   "id": "dosnoches",
+   "es": "Es para dos noches.",
+   "nn": "Det er for to netter.",
+   "en": "It’s for two nights.",
+   "spk": "f",
+   "vocab": {
+    "es": "noches",
+    "nn": "netter",
+    "en": "nights"
+   }
+  },
+  "pasaporte": {
+   "id": "pasaporte",
+   "es": "¿Me muestra su pasaporte, por favor?",
+   "nn": "Kan eg få sjå passet ditt?",
+   "en": "May I see your passport, please?",
+   "spk": "m",
+   "vocab": {
+    "es": "pasaporte",
+    "nn": "passet",
+    "en": "passport"
+   }
+  },
+  "llave": {
+   "id": "llave",
+   "es": "Bienvenidos, aquí tiene su llave.",
+   "nn": "Velkomne! Her er nøkkelen.",
+   "en": "Welcome, here is your key.",
+   "spk": "m",
+   "vocab": {
+    "es": "llave",
+    "nn": "nøkkelen",
+    "en": "key"
+   }
+  },
+  "desayuno": {
+   "id": "desayuno",
+   "es": "¿A qué hora es el desayuno?",
+   "nn": "Når er frukosten?",
+   "en": "What time is breakfast?",
+   "spk": "f",
+   "vocab": {
+    "es": "desayuno",
+    "nn": "frukosten",
+    "en": "breakfast"
+   },
+   "note": {
+    "nn": "«¿A qué hora…?» = kva tid …? Superviktig spørsmål på reise.",
+    "en": "«¿A qué hora…?» = what time…? Super useful when travelling.",
+    "es": "«¿A qué hora…?» para preguntar la hora de algo."
+   }
+  },
+  "sietediez": {
+   "id": "sietediez",
+   "es": "El desayuno es de siete a diez.",
+   "nn": "Frukosten er frå sju til ti.",
+   "en": "Breakfast is from seven to ten.",
+   "spk": "m",
+   "vocab": {
+    "es": "siete",
+    "nn": "sju",
+    "en": "seven"
+   }
+  },
+  "wifi": {
+   "id": "wifi",
+   "es": "¿Cuál es la contraseña del wifi?",
+   "nn": "Kva er passordet til wifien?",
+   "en": "What’s the wifi password?",
+   "spk": "f",
+   "vocab": {
+    "es": "contraseña",
+    "nn": "passordet",
+    "en": "password"
+   },
+   "note": {
+    "nn": "Nokre seier òg «clave» om passordet.",
+    "en": "Some people also say «clave» for password.",
+    "es": "También se dice «clave»."
+   }
+  },
+  "ascensor": {
+   "id": "ascensor",
+   "es": "¿Dónde está el ascensor?",
+   "nn": "Kvar er heisen?",
+   "en": "Where is the elevator?",
+   "spk": "f",
+   "vocab": {
+    "es": "ascensor",
+    "nn": "heisen",
+    "en": "elevator"
+   }
+  },
+  "piso": {
+   "id": "piso",
+   "es": "Su habitación está en el tercer piso.",
+   "nn": "Rommet ditt er i tredje etasje.",
+   "en": "Your room is on the third floor.",
+   "spk": "m",
+   "vocab": {
+    "es": "piso",
+    "nn": "etasje",
+    "en": "floor"
+   }
+  },
+  "toalla": {
+   "id": "toalla",
+   "es": "¿Me puede dar otra toalla?",
+   "nn": "Kan eg få eit handkle til?",
+   "en": "Could I have another towel?",
+   "spk": "f",
+   "vocab": {
+    "es": "toalla",
+    "nn": "handkle",
+    "en": "towel"
+   }
+  },
+  "ducha": {
+   "id": "ducha",
+   "es": "No hay agua caliente en la ducha.",
+   "nn": "Det er ikkje varmtvatn i dusjen.",
+   "en": "There’s no hot water in the shower.",
+   "spk": "f",
+   "vocab": {
+    "es": "ducha",
+    "nn": "dusjen",
+    "en": "shower"
+   }
+  },
+  "almohada": {
+   "id": "almohada",
+   "es": "¿Tiene una almohada más?",
+   "nn": "Har de ei pute til?",
+   "en": "Do you have an extra pillow?",
+   "spk": "f",
+   "vocab": {
+    "es": "almohada",
+    "nn": "pute",
+    "en": "pillow"
+   }
+  },
+  "limpiar": {
+   "id": "limpiar",
+   "es": "¿Pueden limpiar la habitación, por favor?",
+   "nn": "Kan de reingjere rommet, takk?",
+   "en": "Could you clean the room, please?",
+   "spk": "f",
+   "vocab": {
+    "es": "habitación",
+    "nn": "rommet",
+    "en": "room"
+   }
+  },
+  "enseguida": {
+   "id": "enseguida",
+   "es": "Enseguida se la llevamos.",
+   "nn": "Vi kjem med det med ein gong.",
+   "en": "We’ll bring it right away.",
+   "spk": "m"
+  },
+  "checkout": {
+   "id": "checkout",
+   "es": "¿A qué hora es la salida?",
+   "nn": "Når må vi sjekke ut?",
+   "en": "What time is check-out?",
+   "spk": "f"
+  },
+  "aldoce": {
+   "id": "aldoce",
+   "es": "La salida es a las doce.",
+   "nn": "De må sjekke ut klokka tolv.",
+   "en": "Check-out is at twelve.",
+   "spk": "m",
+   "vocab": {
+    "es": "doce",
+    "nn": "tolv",
+    "en": "twelve"
+   }
+  },
+  "maletas": {
+   "id": "maletas",
+   "es": "¿Puedo dejar mis maletas aquí?",
+   "nn": "Kan eg la koffertane mine stå her?",
+   "en": "Can I leave my suitcases here?",
+   "spk": "f",
+   "vocab": {
+    "es": "maletas",
+    "nn": "koffertane",
+    "en": "suitcases"
+   }
+  },
+  "taxiaero": {
+   "id": "taxiaero",
+   "es": "¿Me puede pedir un taxi al aeropuerto?",
+   "nn": "Kan du bestille ein taxi til flyplassen for meg?",
+   "en": "Could you call me a taxi to the airport?",
+   "spk": "f"
+  },
+  "graciastodo": {
+   "id": "graciastodo",
+   "es": "Muchas gracias por todo.",
+   "nn": "Tusen takk for alt.",
+   "en": "Thank you so much for everything.",
+   "spk": "f",
+   "vocab": {
+    "es": "todo",
+    "nn": "alt",
+    "en": "everything"
+   }
+  },
+  "buenviaje": {
+   "id": "buenviaje",
+   "es": "¡Que tenga un buen viaje!",
+   "nn": "God tur!",
+   "en": "Have a good trip!",
+   "spk": "m"
+  }
+ },
+ "units": [
+  {
+   "id": "u1",
+   "icon": "👋",
+   "title": {
+    "es": "Saludar y presentarse",
+    "nn": "Helse og presentere seg",
+    "en": "Greetings and introductions"
+   },
+   "can": {
+    "es": "Puedo saludar y presentarme en {L}",
+    "nn": "Eg kan helse og presentere meg på {L}",
+    "en": "I can greet people and introduce myself in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u1l1",
+     "title": {
+      "es": "Hola y adiós",
+      "nn": "Hei og ha det",
+      "en": "Hello and goodbye"
+     },
+     "teach": [
+      "hola",
+      "tardes",
+      "noches",
+      "comoesta",
+      "biengracias",
+      "chao"
+     ],
+     "dlg": [
+      [
+       "o",
+       "tardes"
+      ],
+      [
+       "me",
+       "tardes",
+       "cuenta",
+       "mebajo"
+      ],
+      [
+       "o",
+       "comoesta"
+      ],
+      [
+       "me",
+       "biengracias",
+       "mapa",
+       "diezmin"
+      ],
+      [
+       "o",
+       "chao"
+      ],
+      [
+       "me",
+       "chao",
+       "hola",
+       "mesa"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de saludar a alguien a cualquier hora del día",
+      "nn": "No kan du helse på nokon når som helst på dagen",
+      "en": "Now you can greet someone at any time of day"
+     }
+    },
+    {
+     "id": "u1l2",
+     "title": {
+      "es": "¿Cómo te llamas?",
+      "nn": "Kva heiter du?",
+      "en": "What’s your name?"
+     },
+     "teach": [
+      "mellamo",
+      "comotellamas",
+      "muchogusto",
+      "dedonde",
+      "soynoruega",
+      "soychile"
+     ],
+     "dlg": [
+      [
+       "o",
+       "comotellamas"
+      ],
+      [
+       "me",
+       "mellamo",
+       "noches",
+       "cuenta"
+      ],
+      [
+       "o",
+       "quebueno"
+      ],
+      [
+       "o",
+       "dedonde"
+      ],
+      [
+       "me",
+       "soynoruega",
+       "pan",
+       "lejos"
+      ],
+      [
+       "o",
+       "soychile"
+      ],
+      [
+       "me",
+       "muchogusto",
+       "frio",
+       "salida"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de presentarte y decir de dónde eres",
+      "nn": "No kan du presentere deg og seie kvar du kjem frå",
+      "en": "Now you can introduce yourself and say where you’re from"
+     }
+    },
+    {
+     "id": "u1l3",
+     "title": {
+      "es": "Cuando no entiendo",
+      "nn": "Når eg ikkje forstår",
+      "en": "When I don’t understand"
+     },
+     "teach": [
+      "noentiendo",
+      "despacio",
+      "repetir",
+      "significa",
+      "aprendiendo"
+     ],
+     "dlg": [
+      [
+       "o",
+       "cambiar"
+      ],
+      [
+       "me",
+       "noentiendo",
+       "tarjeta",
+       "fiebre"
+      ],
+      [
+       "o",
+       "claroayudo"
+      ],
+      [
+       "me",
+       "despacio",
+       "cuenta",
+       "metro"
+      ],
+      [
+       "o",
+       "cambiar"
+      ],
+      [
+       "me",
+       "aprendiendo",
+       "caro",
+       "ducha"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir que te hablen más despacio, sin miedo",
+      "nn": "No kan du be folk snakke saktare, utan å vere redd",
+      "en": "Now you can ask people to speak more slowly, without fear"
+     }
+    },
+    {
+     "id": "u1l4",
+     "title": {
+      "es": "Mi familia y mis amigos",
+      "nn": "Familien og vennene mine",
+      "en": "My family and friends"
+     },
+     "teach": [
+      "mama",
+      "hermano",
+      "cuantosanos",
+      "sieteanos",
+      "amigos"
+     ],
+     "dlg": [
+      [
+       "o",
+       "comotellamas"
+      ],
+      [
+       "me",
+       "mellamo",
+       "cuenta",
+       "derecha"
+      ],
+      [
+       "me",
+       "mama",
+       "tos",
+       "boleto"
+      ],
+      [
+       "o",
+       "muchogusto"
+      ],
+      [
+       "o",
+       "cuantosanos"
+      ],
+      [
+       "me",
+       "sieteanos",
+       "dosnoches",
+       "veinte"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de presentar a tu familia y a tus amigos",
+      "nn": "No kan du presentere familien og vennene dine",
+      "en": "Now you can introduce your family and friends"
+     }
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "icon": "🍽️",
+   "title": {
+    "es": "En el restaurante",
+    "nn": "På restauranten",
+    "en": "At the restaurant"
+   },
+   "can": {
+    "es": "Puedo pedir comida en un restaurante en {L}",
+    "nn": "Eg kan bestille mat på restaurant på {L}",
+    "en": "I can order food at a restaurant in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u2l1",
+     "title": {
+      "es": "Una mesa, por favor",
+      "nn": "Eit bord, takk",
+      "en": "A table, please"
+     },
+     "teach": [
+      "mesa",
+      "libre",
+      "pasen",
+      "menu",
+      "bano"
+     ],
+     "dlg": [
+      [
+       "o",
+       "tardes"
+      ],
+      [
+       "me",
+       "mesa",
+       "sieteanos",
+       "mebajo"
+      ],
+      [
+       "o",
+       "pasen"
+      ],
+      [
+       "me",
+       "menu",
+       "cabeza",
+       "maletas"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "bano",
+       "dosnoches",
+       "frio"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir una mesa y el menú por tu cuenta",
+      "nn": "No kan du be om eit bord og menyen heilt på eiga hand",
+      "en": "Now you can ask for a table and the menu on your own"
+     }
+    },
+    {
+     "id": "u2l2",
+     "title": {
+      "es": "Algo para tomar",
+      "nn": "Noko å drikke",
+      "en": "Something to drink"
+     },
+     "teach": [
+      "agua",
+      "jugo",
+      "chocolate",
+      "hielo",
+      "algomas",
+      "nadamas"
+     ],
+     "dlg": [
+      [
+       "o",
+       "vanapedir"
+      ],
+      [
+       "me",
+       "jugo",
+       "meperdi",
+       "piso"
+      ],
+      [
+       "o",
+       "algomas"
+      ],
+      [
+       "me",
+       "agua",
+       "talla",
+       "ayer"
+      ],
+      [
+       "me",
+       "hielo",
+       "derecha",
+       "nombre"
+      ],
+      [
+       "o",
+       "algomas"
+      ],
+      [
+       "me",
+       "nadamas",
+       "izquierda",
+       "receta"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir algo para tomar por tu cuenta",
+      "nn": "No kan du bestille noko å drikke på eiga hand",
+      "en": "Now you can order something to drink on your own"
+     }
+    },
+    {
+     "id": "u2l3",
+     "title": {
+      "es": "¿Qué van a pedir?",
+      "nn": "Kva vil de bestille?",
+      "en": "What would you like?"
+     },
+     "teach": [
+      "vanapedir",
+      "sopa",
+      "pollo",
+      "alergia",
+      "sincarne",
+      "rico"
+     ],
+     "dlg": [
+      [
+       "o",
+       "vanapedir"
+      ],
+      [
+       "me",
+       "pollo",
+       "boleto",
+       "ascensor"
+      ],
+      [
+       "me",
+       "alergia",
+       "cerca",
+       "mebajo"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "rico",
+       "lejos",
+       "caro"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir una comida por tu cuenta y avisar si tienes alergia",
+      "nn": "No kan du bestille mat på eiga hand og seie frå om allergi",
+      "en": "Now you can order a meal on your own and mention allergies"
+     }
+    },
+    {
+     "id": "u2l4",
+     "title": {
+      "es": "La cuenta, por favor",
+      "nn": "Rekninga, takk",
+      "en": "The check, please"
+     },
+     "teach": [
+      "cuenta",
+      "tarjeta",
+      "efectivo",
+      "todorico",
+      "buendia"
+     ],
+     "dlg": [
+      [
+       "me",
+       "cuenta",
+       "dedonde",
+       "hospital"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "tarjeta",
+       "metro",
+       "almohada"
+      ],
+      [
+       "me",
+       "todorico",
+       "noentiendo",
+       "frio"
+      ],
+      [
+       "o",
+       "buendia"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pagar y despedirte con amabilidad",
+      "nn": "No kan du betale og seie ha det på ein venleg måte",
+      "en": "Now you can pay and say goodbye kindly"
+     }
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "icon": "🚌",
+   "title": {
+    "es": "Moverse por la ciudad",
+    "nn": "Kome seg rundt i byen",
+    "en": "Getting around town"
+   },
+   "can": {
+    "es": "Puedo usar el transporte en {L}",
+    "nn": "Eg kan bruke kollektivtransport på {L}",
+    "en": "I can use public transport in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u3l1",
+     "title": {
+      "es": "En autobús",
+      "nn": "Med buss",
+      "en": "By bus"
+     },
+     "teach": [
+      "parada",
+      "centro",
+      "boleto",
+      "cuestaboleto",
+      "mebajo"
+     ],
+     "dlg": [
+      [
+       "me",
+       "centro",
+       "sopa",
+       "toalla"
+      ],
+      [
+       "o",
+       "siva"
+      ],
+      [
+       "me",
+       "boleto",
+       "cuenta",
+       "sieteanos"
+      ],
+      [
+       "o",
+       "veinte"
+      ],
+      [
+       "me",
+       "mebajo",
+       "rico",
+       "mama"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de tomar un autobús por tu cuenta",
+      "nn": "No kan du ta bussen på eiga hand",
+      "en": "Now you can take a bus on your own"
+     }
+    },
+    {
+     "id": "u3l2",
+     "title": {
+      "es": "En metro",
+      "nn": "Med T-bane",
+      "en": "On the subway"
+     },
+     "teach": [
+      "metro",
+      "linea",
+      "cambiar",
+      "salida",
+      "mapa"
+     ],
+     "dlg": [
+      [
+       "me",
+       "linea",
+       "jugo",
+       "cabeza"
+      ],
+      [
+       "o",
+       "lineaazul"
+      ],
+      [
+       "me",
+       "mapa",
+       "hielo",
+       "regalo"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "graciasayuda",
+       "sopa",
+       "fiebre"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de moverte en metro por tu cuenta",
+      "nn": "No kan du reise med T-bane på eiga hand",
+      "en": "Now you can ride the subway on your own"
+     }
+    },
+    {
+     "id": "u3l3",
+     "title": {
+      "es": "En taxi",
+      "nn": "Med taxi",
+      "en": "By taxi"
+     },
+     "teach": [
+      "taxi",
+      "direccion",
+      "cinturon",
+      "cuantotarda",
+      "diezmin",
+      "aquibien"
+     ],
+     "dlg": [
+      [
+       "me",
+       "direccion",
+       "menu",
+       "talla"
+      ],
+      [
+       "o",
+       "cinturon"
+      ],
+      [
+       "me",
+       "cuantotarda",
+       "sincarne",
+       "hermano"
+      ],
+      [
+       "o",
+       "diezmin"
+      ],
+      [
+       "me",
+       "aquibien",
+       "alergia",
+       "piso"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de tomar un taxi y llegar a donde quieres",
+      "nn": "No kan du ta taxi og kome dit du vil",
+      "en": "Now you can take a taxi and get where you want"
+     }
+    },
+    {
+     "id": "u3l4",
+     "title": {
+      "es": "¿Cómo llego?",
+      "nn": "Korleis kjem eg dit?",
+      "en": "How do I get there?"
+     },
+     "teach": [
+      "comollego",
+      "derecho",
+      "derecha",
+      "izquierda",
+      "cerca",
+      "lejos"
+     ],
+     "dlg": [
+      [
+       "me",
+       "comollego",
+       "cuenta",
+       "sieteanos"
+      ],
+      [
+       "o",
+       "derecho"
+      ],
+      [
+       "o",
+       "derecha"
+      ],
+      [
+       "me",
+       "lejos",
+       "rico",
+       "jugo"
+      ],
+      [
+       "o",
+       "cerca"
+      ],
+      [
+       "me",
+       "graciasayuda",
+       "tos",
+       "efectivo"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de preguntar el camino y entender la respuesta",
+      "nn": "No kan du spørje om vegen og forstå svaret",
+      "en": "Now you can ask for directions and understand the answer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "icon": "🛒",
+   "title": {
+    "es": "De compras",
+    "nn": "Ut og handle",
+    "en": "Going shopping"
+   },
+   "can": {
+    "es": "Puedo hacer compras y entender precios en {L}",
+    "nn": "Eg kan handle og forstå prisar på {L}",
+    "en": "I can go shopping and understand prices in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u4l1",
+     "title": {
+      "es": "Números del 1 al 10",
+      "nn": "Tal frå 1 til 10",
+      "en": "Numbers 1 to 10"
+     },
+     "teach": [
+      "uno5",
+      "seis10",
+      "peras",
+      "panes",
+      "huevos"
+     ],
+     "dlg": [
+      [
+       "o",
+       "ayudoalgo"
+      ],
+      [
+       "me",
+       "huevos",
+       "mebajo",
+       "hospital"
+      ],
+      [
+       "o",
+       "algomas"
+      ],
+      [
+       "me",
+       "panes",
+       "fiebre",
+       "linea"
+      ],
+      [
+       "o",
+       "algomas"
+      ],
+      [
+       "me",
+       "algomasno",
+       "izquierda",
+       "cabeza"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de contar hasta diez y pedir cantidades",
+      "nn": "No kan du telje til ti og be om eit visst tal",
+      "en": "Now you can count to ten and ask for amounts"
+     }
+    },
+    {
+     "id": "u4l2",
+     "title": {
+      "es": "¿Cuánto cuesta?",
+      "nn": "Kor mykje kostar det?",
+      "en": "How much is it?"
+     },
+     "teach": [
+      "cuantoesto",
+      "veinte",
+      "caro",
+      "barato",
+      "cien"
+     ],
+     "dlg": [
+      [
+       "me",
+       "cuantoesto",
+       "mellamo",
+       "bano"
+      ],
+      [
+       "o",
+       "cien"
+      ],
+      [
+       "me",
+       "caro",
+       "noches",
+       "sueno"
+      ],
+      [
+       "me",
+       "barato",
+       "ducha",
+       "piso"
+      ],
+      [
+       "o",
+       "veinte"
+      ],
+      [
+       "me",
+       "tarjeta",
+       "dedonde",
+       "respire"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de preguntar precios y entender cuánto pagar",
+      "nn": "No kan du spørje om prisen og forstå kor mykje du skal betale",
+      "en": "Now you can ask prices and understand how much to pay"
+     }
+    },
+    {
+     "id": "u4l3",
+     "title": {
+      "es": "En el supermercado",
+      "nn": "På butikken",
+      "en": "At the supermarket"
+     },
+     "teach": [
+      "pan",
+      "sitenemos",
+      "leche",
+      "fondo",
+      "manzanas",
+      "bolsa"
+     ],
+     "dlg": [
+      [
+       "me",
+       "pan",
+       "dosnoches",
+       "cinturon"
+      ],
+      [
+       "o",
+       "sitenemos"
+      ],
+      [
+       "me",
+       "leche",
+       "sieteanos",
+       "mejor"
+      ],
+      [
+       "o",
+       "fondo"
+      ],
+      [
+       "me",
+       "bolsa",
+       "mellamo",
+       "metro"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de hacer las compras del súper por tu cuenta",
+      "nn": "No kan du handle mat på butikken på eiga hand",
+      "en": "Now you can do the grocery shopping on your own"
+     }
+    },
+    {
+     "id": "u4l4",
+     "title": {
+      "es": "En una tienda",
+      "nn": "I ein butikk",
+      "en": "In a shop"
+     },
+     "teach": [
+      "mirando",
+      "talla",
+      "probarme",
+      "azul",
+      "regalo",
+      "mellevo"
+     ],
+     "dlg": [
+      [
+       "o",
+       "ayudoalgo"
+      ],
+      [
+       "me",
+       "mirando",
+       "fiebre",
+       "centro"
+      ],
+      [
+       "me",
+       "talla",
+       "mesa",
+       "hospital"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "regalo",
+       "cuantotarda",
+       "tos"
+      ],
+      [
+       "me",
+       "mellevo",
+       "noentiendo",
+       "lejos"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de elegir y comprar un regalo por tu cuenta",
+      "nn": "No kan du velje og kjøpe ei gåve på eiga hand",
+      "en": "Now you can choose and buy a gift on your own"
+     }
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "icon": "💊",
+   "title": {
+    "es": "Salud y ayuda",
+    "nn": "Helse og hjelp",
+    "en": "Health and help"
+   },
+   "can": {
+    "es": "Puedo cuidarme y pedir ayuda en {L}",
+    "nn": "Eg kan ta vare på meg sjølv og be om hjelp på {L}",
+    "en": "I can take care of myself and ask for help in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u5l1",
+     "title": {
+      "es": "¿Cómo me siento?",
+      "nn": "Korleis har eg det?",
+      "en": "How do I feel?"
+     },
+     "teach": [
+      "cabeza",
+      "estomago",
+      "fiebre",
+      "frio",
+      "sueno",
+      "mejor"
+     ],
+     "dlg": [
+      [
+       "o",
+       "quetepasa"
+      ],
+      [
+       "me",
+       "cabeza",
+       "mesa",
+       "mapa"
+      ],
+      [
+       "me",
+       "frio",
+       "cuenta",
+       "boleto"
+      ],
+      [
+       "o",
+       "nopreocupes"
+      ],
+      [
+       "me",
+       "mejor",
+       "caro",
+       "derecha"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de decir cómo te sientes",
+      "nn": "No kan du seie korleis du har det",
+      "en": "Now you can say how you feel"
+     }
+    },
+    {
+     "id": "u5l2",
+     "title": {
+      "es": "En la farmacia",
+      "nn": "På apoteket",
+      "en": "At the pharmacy"
+     },
+     "teach": [
+      "farmacia",
+      "tos",
+      "curitas",
+      "receta",
+      "cucharada",
+      "mejorese"
+     ],
+     "dlg": [
+      [
+       "o",
+       "ayudoalgo"
+      ],
+      [
+       "me",
+       "tos",
+       "jugo",
+       "metro"
+      ],
+      [
+       "me",
+       "receta",
+       "mesa",
+       "azul"
+      ],
+      [
+       "o",
+       "cucharada"
+      ],
+      [
+       "me",
+       "graciasayuda",
+       "mebajo",
+       "caro"
+      ],
+      [
+       "o",
+       "mejorese"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de comprar lo que necesitas en una farmacia",
+      "nn": "No kan du kjøpe det du treng på apoteket",
+      "en": "Now you can buy what you need at a pharmacy"
+     }
+    },
+    {
+     "id": "u5l3",
+     "title": {
+      "es": "Pedir ayuda",
+      "nn": "Be om hjelp",
+      "en": "Asking for help"
+     },
+     "teach": [
+      "ayudar",
+      "meperdi",
+      "nomama",
+      "nopreocupes",
+      "numeropapa",
+      "hospital"
+     ],
+     "dlg": [
+      [
+       "me",
+       "ayudar",
+       "rico",
+       "menu"
+      ],
+      [
+       "o",
+       "quetepasa"
+      ],
+      [
+       "me",
+       "nomama",
+       "tarjeta",
+       "sopa"
+      ],
+      [
+       "o",
+       "nopreocupes"
+      ],
+      [
+       "me",
+       "numeropapa",
+       "peras",
+       "azul"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir ayuda con calma si te pierdes",
+      "nn": "No kan du roleg be om hjelp om du går deg vill",
+      "en": "Now you can calmly ask for help if you get lost"
+     }
+    },
+    {
+     "id": "u5l4",
+     "title": {
+      "es": "En el doctor",
+      "nn": "Hos legen",
+      "en": "At the doctor"
+     },
+     "teach": [
+      "cita",
+      "ayer",
+      "boca",
+      "respire",
+      "resfriado"
+     ],
+     "dlg": [
+      [
+       "me",
+       "cita",
+       "jugo",
+       "mapa"
+      ],
+      [
+       "o",
+       "quetepasa"
+      ],
+      [
+       "me",
+       "ayer",
+       "mellevo",
+       "centro"
+      ],
+      [
+       "o",
+       "boca"
+      ],
+      [
+       "o",
+       "resfriado"
+      ],
+      [
+       "me",
+       "graciasayuda",
+       "cuenta",
+       "talla"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de explicarle al doctor qué te pasa",
+      "nn": "No kan du forklare legen kva som er gale",
+      "en": "Now you can tell the doctor what’s wrong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "icon": "🏨",
+   "title": {
+    "es": "En el hotel",
+    "nn": "På hotellet",
+    "en": "At the hotel"
+   },
+   "can": {
+    "es": "Puedo alojarme en un hotel en {L}",
+    "nn": "Eg kan bu på hotell på {L}",
+    "en": "I can stay at a hotel in {L}"
+   },
+   "lessons": [
+    {
+     "id": "u6l1",
+     "title": {
+      "es": "Llegar al hotel",
+      "nn": "Kome til hotellet",
+      "en": "Arriving at the hotel"
+     },
+     "teach": [
+      "reserva",
+      "nombre",
+      "dosnoches",
+      "pasaporte",
+      "llave"
+     ],
+     "dlg": [
+      [
+       "me",
+       "reserva",
+       "cabeza",
+       "mapa"
+      ],
+      [
+       "o",
+       "aquien"
+      ],
+      [
+       "me",
+       "nombre",
+       "frio",
+       "tos"
+      ],
+      [
+       "o",
+       "pasaporte"
+      ],
+      [
+       "me",
+       "claroaqui",
+       "mebajo",
+       "hielo"
+      ],
+      [
+       "o",
+       "llave"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de registrarte en un hotel por tu cuenta",
+      "nn": "No kan du sjekke inn på eit hotell på eiga hand",
+      "en": "Now you can check in at a hotel on your own"
+     }
+    },
+    {
+     "id": "u6l2",
+     "title": {
+      "es": "Preguntas útiles",
+      "nn": "Nyttige spørsmål",
+      "en": "Useful questions"
+     },
+     "teach": [
+      "desayuno",
+      "sietediez",
+      "wifi",
+      "ascensor",
+      "piso"
+     ],
+     "dlg": [
+      [
+       "me",
+       "desayuno",
+       "boleto",
+       "peras"
+      ],
+      [
+       "o",
+       "sietediez"
+      ],
+      [
+       "me",
+       "wifi",
+       "nomama",
+       "izquierda"
+      ],
+      [
+       "me",
+       "ascensor",
+       "rico",
+       "fiebre"
+      ],
+      [
+       "o",
+       "piso"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de preguntar todo lo que necesitas en el hotel",
+      "nn": "No kan du spørje om alt du treng på hotellet",
+      "en": "Now you can ask for everything you need at the hotel"
+     }
+    },
+    {
+     "id": "u6l3",
+     "title": {
+      "es": "Pedir cosas",
+      "nn": "Be om ting",
+      "en": "Asking for things"
+     },
+     "teach": [
+      "toalla",
+      "almohada",
+      "ducha",
+      "limpiar",
+      "enseguida"
+     ],
+     "dlg": [
+      [
+       "o",
+       "ayudoalgo"
+      ],
+      [
+       "me",
+       "toalla",
+       "huevos",
+       "derecho"
+      ],
+      [
+       "o",
+       "enseguida"
+      ],
+      [
+       "me",
+       "almohada",
+       "cuenta",
+       "tos"
+      ],
+      [
+       "me",
+       "ducha",
+       "jugo",
+       "mama"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de pedir lo que te falta en tu habitación",
+      "nn": "No kan du be om det du manglar på rommet",
+      "en": "Now you can ask for what’s missing in your room"
+     }
+    },
+    {
+     "id": "u6l4",
+     "title": {
+      "es": "Hasta pronto",
+      "nn": "Ha det bra",
+      "en": "See you soon"
+     },
+     "teach": [
+      "checkout",
+      "aldoce",
+      "maletas",
+      "taxiaero",
+      "graciastodo",
+      "buenviaje"
+     ],
+     "dlg": [
+      [
+       "me",
+       "checkout",
+       "pan",
+       "fiebre"
+      ],
+      [
+       "o",
+       "aldoce"
+      ],
+      [
+       "me",
+       "maletas",
+       "alergia",
+       "azul"
+      ],
+      [
+       "o",
+       "claroaqui"
+      ],
+      [
+       "me",
+       "graciastodo",
+       "noentiendo",
+       "caro"
+      ],
+      [
+       "o",
+       "buenviaje"
+      ]
+     ],
+     "can": {
+      "es": "Ya eres capaz de salir del hotel y viajar tranquilo al aeropuerto",
+      "nn": "No kan du sjekke ut og reise roleg til flyplassen",
+      "en": "Now you can check out and travel calmly to the airport"
+     }
+    }
+   ]
+  }
+ ],
+ "tips": {
+  "es": {
+   "u1l1": {
+    "nn": "I Latin-Amerika er det vanleg å helse med eit smil og eit «buenos días» når du kjem inn i ein butikk eller ein buss.",
+    "en": "In Latin America it’s common to greet with a smile and a «buenos días» when you enter a shop or a bus."
+   },
+   "u1l2": {
+    "nn": "Spansk har to «du»: «tú» (venleg, til born og vener) og «usted» (høfleg, til vaksne du ikkje kjenner).",
+    "en": "Spanish has two “you”s: «tú» (friendly, for kids and friends) and «usted» (polite, for adults you don’t know)."
+   },
+   "u1l3": {
+    "nn": "Spørsmål byrjar med «¿» og sluttar med «?». Utrop: «¡…!».",
+    "en": "Questions start with «¿» and end with «?». Exclamations: «¡…!»."
+   },
+   "u1l4": {
+    "nn": "Alder seier ein med «tener» (å ha): Tengo siete años.",
+    "en": "Age uses «tener» (to have): Tengo siete años."
+   },
+   "u2l1": {
+    "nn": "I Latin-Amerika seier ein «ustedes» til fleire personar, både venleg og høfleg. «Vosotros» høyrer du nesten berre i Spania.",
+    "en": "In Latin America «ustedes» is used for “you all”, friendly or polite. «Vosotros» is mostly heard in Spain."
+   },
+   "u2l2": {
+    "nn": "«Quisiera…» (eg skulle gjerne hatt) er den høflegaste måten å bestille på.",
+    "en": "«Quisiera…» (I would like) is the most polite way to order."
+   },
+   "u2l3": {
+    "nn": "«Rico» om mat = godt! Kokken blir glad om du seier «¡Está muy rico!».",
+    "en": "«Rico» about food = tasty! The cook will be happy if you say «¡Está muy rico!»."
+   },
+   "u2l4": {
+    "nn": "Ofte må du be om rekninga sjølv. Det er ikkje uhøfleg, det er heilt vanleg.",
+    "en": "You usually have to ask for the check yourself. It isn’t rude, it’s normal."
+   },
+   "u3l1": {
+    "nn": "Bussen har mange namn: autobús (forstår alle), micro (Chile), camión (Mexico), colectivo (Argentina).",
+    "en": "The bus has many names: autobús (understood everywhere), micro (Chile), camión (Mexico), colectivo (Argentina)."
+   },
+   "u3l2": {
+    "nn": "Metro finst i mellom anna Santiago, Mexico by, Buenos Aires, Lima og Medellín.",
+    "en": "There are subways in Santiago, Mexico City, Buenos Aires, Lima, Medellín and more."
+   },
+   "u3l3": {
+    "nn": "«Usted»-forma for å be nokon gjere noko: póngase, siga, doble. Høfleg og vanleg.",
+    "en": "The «usted» form to ask someone to do something: póngase, siga, doble. Polite and common."
+   },
+   "u3l4": {
+    "nn": "derecha = høgre, derecho = rett fram. Berre ein bokstav skil dei!",
+    "en": "derecha = right, derecho = straight ahead. Just one letter apart!"
+   },
+   "u4l1": {
+    "nn": "Tala 1–10: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+    "en": "Numbers 1–10: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez."
+   },
+   "u4l2": {
+    "nn": "«Cuesta» for éin ting, «cuestan» for fleire: ¿Cuánto cuestan las peras?",
+    "en": "«Cuesta» for one thing, «cuestan» for several: ¿Cuánto cuestan las peras?"
+   },
+   "u4l3": {
+    "nn": "Mange stader må du be om pose. Ta gjerne med din eigen!",
+    "en": "In many places you need to ask for a bag. Bringing your own is great too!"
+   },
+   "u4l4": {
+    "nn": "«Me lo llevo» = eg tek han. «Lo» viser til tingen du kjøper.",
+    "en": "«Me lo llevo» = I’ll take it. «Lo» refers to the thing you’re buying."
+   },
+   "u5l1": {
+    "nn": "«Me duele» + kroppsdel: me duele la cabeza, me duele el estómago.",
+    "en": "«Me duele» + body part: me duele la cabeza, me duele el estómago."
+   },
+   "u5l2": {
+    "nn": "På apoteket kan du spørje om råd. Farmasøyten hjelper deg gjerne.",
+    "en": "At the pharmacy you can ask for advice. The pharmacist is happy to help."
+   },
+   "u5l3": {
+    "nn": "Lær deg telefonnummeret til ein vaksen du kjenner. Det er lurt over alt i verda.",
+    "en": "Learn the phone number of an adult you know. It’s smart anywhere in the world."
+   },
+   "u5l4": {
+    "nn": "Legen brukar ofte «usted»: abra, respire. Det er høfleg, ikkje strengt.",
+    "en": "Doctors often use «usted»: abra, respire. It’s polite, not strict."
+   },
+   "u6l1": {
+    "nn": "«Reserva» = bestilling. Du kan seie «tengo una reserva» på hotell og restaurant.",
+    "en": "«Reserva» = reservation. Say «tengo una reserva» at hotels and restaurants."
+   },
+   "u6l2": {
+    "nn": "Etasjar: primer piso, segundo piso, tercer piso. I nokre land heiter første etasje «planta baja».",
+    "en": "Floors: primer piso, segundo piso, tercer piso. In some countries the ground floor is «planta baja»."
+   },
+   "u6l3": {
+    "nn": "«Otra toalla» = eit handkle til. Ikkje «una otra», berre «otra».",
+    "en": "«Otra toalla» = another towel. Not «una otra», just «otra»."
+   },
+   "u6l4": {
+    "nn": "«¡Que tenga un buen viaje!» seier ein til alle som skal reise. Svar: «¡Gracias, igualmente!»",
+    "en": "«¡Que tenga un buen viaje!» is said to anyone travelling. Reply: «¡Gracias, igualmente!»"
+   }
+  },
+  "nn": {
+   "u1": {
+    "es": "En noruego no hay «usted»: a todos se les dice «du», también a los adultos.",
+    "en": "Norwegian has no polite “you”: everyone is «du», adults too."
+   },
+   "u2": {
+    "es": "Para pedir algo amablemente se dice «Kan eg få …, takk?» (¿Me da…, gracias?).",
+    "en": "To ask politely, say «Kan eg få …, takk?» (Can I have…, thanks?)."
+   },
+   "u3": {
+    "es": "«Kvar» = dónde, «korleis» = cómo, «kor mykje» = cuánto. En nynorsk empiezan con «k».",
+    "en": "«Kvar» = where, «korleis» = how, «kor mykje» = how much. In Nynorsk they start with «k»."
+   },
+   "u4": {
+    "es": "En Noruega casi todo se paga con tarjeta o con el celular.",
+    "en": "In Norway almost everything is paid by card or phone."
+   },
+   "u5": {
+    "es": "«Eg har vondt i …» = me duele …: eg har vondt i magen.",
+    "en": "«Eg har vondt i …» = my … hurts: eg har vondt i magen."
+   },
+   "u6": {
+    "es": "En noruego el artículo va al final: «eit rom» (una habitación) → «rommet» (la habitación).",
+    "en": "In Norwegian “the” goes at the end: «eit rom» (a room) → «rommet» (the room)."
+   }
+  },
+  "en": {
+   "u1": {
+    "es": "En inglés «you» sirve para todos, no hay «tú» ni «usted».",
+    "nn": "På engelsk er «you» både du og De."
+   },
+   "u2": {
+    "es": "«Could I have…, please?» es la forma más amable de pedir.",
+    "nn": "«Could I have…, please?» er den høflegaste måten å be om noko på."
+   },
+   "u3": {
+    "es": "En EE. UU. dicen «subway»; en el Reino Unido, «underground» o «tube».",
+    "nn": "I USA seier dei «subway»; i Storbritannia «underground» eller «tube»."
+   },
+   "u4": {
+    "es": "«How much is it?» = ¿cuánto cuesta? Muy útil en cualquier tienda.",
+    "nn": "«How much is it?» = kor mykje kostar det? Nyttig i alle butikkar."
+   },
+   "u5": {
+    "es": "«I have a…» para malestares: I have a headache, I have a cold.",
+    "nn": "«I have a…» om plager: I have a headache, I have a cold."
+   },
+   "u6": {
+    "es": "«Check-in» y «check-out» se usan en hoteles de todo el mundo.",
+    "nn": "«Check-in» og «check-out» brukar ein på hotell over heile verda."
+   }
+  }
+ }
+}
