@@ -26,16 +26,16 @@
   "tardes": {
    "id": "tardes",
    "es": "Buenas tardes.",
-   "nn": "God ettermiddag.",
+   "nn": "God dag.",
    "en": "Good afternoon.",
    "spk": "m",
    "vocab": {
     "es": "tardes",
-    "nn": "ettermiddag",
+    "nn": null,
     "en": "afternoon"
    },
    "note": {
-    "nn": "«Buenas tardes» frå kl. 12 til det blir mørkt.",
+    "nn": "«Buenas tardes» frå kl. 12 til det blir mørkt. På norsk er «God dag» litt høfleg; til dagleg seier ein ofte berre «hei».",
     "en": "«Buenas tardes» from noon until it gets dark.",
     "es": "«Buenas tardes» desde el mediodía hasta que oscurece."
    }
@@ -135,7 +135,7 @@
   "muchogusto": {
    "id": "muchogusto",
    "es": "Mucho gusto.",
-   "nn": "Hyggjeleg å helse på deg.",
+   "nn": "Hyggjeleg å treffe deg.",
    "en": "Nice to meet you.",
    "spk": "m",
    "note": {
@@ -474,12 +474,12 @@
   "vanapedir": {
    "id": "vanapedir",
    "es": "¿Qué van a pedir?",
-   "nn": "Kva vil de bestille?",
+   "nn": "Kva vil de ha?",
    "en": "What would you like to order?",
    "spk": "m",
    "vocab": {
     "es": "pedir",
-    "nn": "bestille",
+    "nn": null,
     "en": "order"
    }
   },
@@ -820,12 +820,12 @@
   "cinturon": {
    "id": "cinturon",
    "es": "Póngase el cinturón, por favor.",
-   "nn": "Ta på deg beltet, er du snill.",
+   "nn": "Ta på deg setebeltet, takk.",
    "en": "Please put on your seat belt.",
    "spk": "m",
    "vocab": {
     "es": "cinturón",
-    "nn": "beltet",
+    "nn": "setebeltet",
     "en": "belt"
    }
   },
@@ -907,12 +907,12 @@
   "cerca": {
    "id": "cerca",
    "es": "Está cerca, a cinco minutos.",
-   "nn": "Det er nært, fem minutt herifrå.",
+   "nn": "Det er ikkje langt, fem minutt herifrå.",
    "en": "It’s close, five minutes away.",
    "spk": "m",
    "vocab": {
     "es": "cerca",
-    "nn": "nært",
+    "nn": null,
     "en": "close"
    }
   },
@@ -1104,12 +1104,12 @@
   "fondo": {
    "id": "fondo",
    "es": "Está al fondo, a la derecha.",
-   "nn": "Den står bakerst, til høgre.",
+   "nn": "Den står bakarst, til høgre.",
    "en": "It’s at the back, on the right.",
    "spk": "m",
    "vocab": {
     "es": "fondo",
-    "nn": "bakerst",
+    "nn": "bakarst",
     "en": "back"
    }
   },
@@ -1176,7 +1176,7 @@
   "probarme": {
    "id": "probarme",
    "es": "¿Dónde puedo probarme esto?",
-   "nn": "Kvar kan eg prøve dette?",
+   "nn": "Kvar kan eg prøve dette på?",
    "en": "Where can I try this on?",
    "spk": "f",
    "vocab": {
@@ -1529,12 +1529,12 @@
   "reserva": {
    "id": "reserva",
    "es": "Buenas tardes, tengo una reserva.",
-   "nn": "God ettermiddag, eg har ei bestilling.",
+   "nn": "God dag, eg har bestilt rom.",
    "en": "Good afternoon, I have a reservation.",
    "spk": "f",
    "vocab": {
     "es": "reserva",
-    "nn": "bestilling",
+    "nn": null,
     "en": "reservation"
    }
   },
@@ -1678,7 +1678,7 @@
   "ducha": {
    "id": "ducha",
    "es": "No hay agua caliente en la ducha.",
-   "nn": "Det er ikkje varmtvatn i dusjen.",
+   "nn": "Det er ikkje varmt vatn i dusjen.",
    "en": "There’s no hot water in the shower.",
    "spk": "f",
    "vocab": {
@@ -1702,7 +1702,7 @@
   "limpiar": {
    "id": "limpiar",
    "es": "¿Pueden limpiar la habitación, por favor?",
-   "nn": "Kan de reingjere rommet, takk?",
+   "nn": "Kan de gjere reint på rommet, takk?",
    "en": "Could you clean the room, please?",
    "spk": "f",
    "vocab": {
@@ -1728,7 +1728,7 @@
   "aldoce": {
    "id": "aldoce",
    "es": "La salida es a las doce.",
-   "nn": "De må sjekke ut klokka tolv.",
+   "nn": "Utsjekking er klokka tolv.",
    "en": "Check-out is at twelve.",
    "spk": "m",
    "vocab": {
@@ -3209,8 +3209,8 @@
   },
   "nn": {
    "u1": {
-    "es": "En noruego no hay «usted»: a todos se les dice «du», también a los adultos.",
-    "en": "Norwegian has no polite “you”: everyone is «du», adults too."
+    "es": "En noruego se saluda con «hei» o «hallo» a cualquier hora. Por la mañana: «god morgon» (entre amigos, «morn»); de noche: «god kveld». «God dag» suena algo formal. Tampoco hay «usted»: a todos se les dice «du».",
+    "en": "In Norwegian you can say «hei» or «hallo» at any time. In the morning: «god morgon» (friends say «morn»); at night: «god kveld». «God dag» sounds a bit formal. There is no polite “you” either: everyone is «du»."
    },
    "u2": {
     "es": "Para pedir algo amablemente se dice «Kan eg få …, takk?» (¿Me da…, gracias?).",

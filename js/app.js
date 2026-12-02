@@ -406,16 +406,16 @@ function Settings(){
       row(t('voiceSpeed'), sel(S.slowRate,[[0.6,'60 %'],[0.7,'70 %'],[0.8,'80 %']], v=>{S.slowRate=+v;save();}))),
     el('div',{class:'card links'}, el('button',{class:'btn ghost wide',onclick:()=>go('credits')}, 'ℹ️ '+t('credits')),
       el('button',{class:'btn ghost wide danger',onclick:async()=>{ if(await modal(t('resetQ'),t('yes'),t('no'))){ const keep={ui:S.ui,palette:S.palette}; S=Object.assign({},DEF,keep); save(); render('onboarding');} }}, t('reset'))),
-    el('p',{class:'ver muted'},'Beta 0.1.0'), nav());
+    el('p',{class:'ver muted'},'Beta 0.1.1'), nav());
 }
 function Credits(){
   app.append(el('header',{class:'top simple'}, el('button',{class:'x',onclick:()=>history.back()},'←'), el('h2',{},t('credits'))),
     el('div',{class:'card credits', html: CREDITS[S.ui]||CREDITS.en}));
 }
 const CREDITS = {
- es:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.0</p><p>Contenido: frases de situaciones reales, revisadas para ser aptas para todas las edades.</p><p>Voces: voces neuronales de Microsoft (Dalia y Jorge, es-MX; Pernille y Finn, nb-NO; Ava y Andrew, en-US), pregeneradas. La voz noruega pronuncia en bokmål.</p><p>Música: «Fiordo en calma» y «La biblioteca del vikingo», compuestas por código para esta app.</p><p>Ilustraciones: vikingo, oso polar y avatares creados para esta app.</p>`,
- nn:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.0</p><p>Innhald: setningar frå verkelege situasjonar, kontrollerte for å passe for alle aldrar.</p><p>Stemmer: nevrale stemmer frå Microsoft (Dalia og Jorge, es-MX; Pernille og Finn, nb-NO; Ava og Andrew, en-US). Den norske stemma har bokmålsuttale.</p><p>Musikk: «Roleg fjord» og «Vikingbiblioteket», laga med kode for denne appen.</p><p>Illustrasjonar: vikingen, isbjørnen og avatarane er laga for denne appen.</p>`,
- en:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.0</p><p>Content: sentences from real situations, checked to be suitable for all ages.</p><p>Voices: Microsoft neural voices (Dalia and Jorge, es-MX; Pernille and Finn, nb-NO; Ava and Andrew, en-US), pre-generated. The Norwegian voice uses Bokmål pronunciation.</p><p>Music: “Calm fjord” and “The viking’s library”, composed with code for this app.</p><p>Illustrations: viking, polar bear and avatars made for this app.</p>`};
+ es:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.1</p><p>Contenido: frases de situaciones reales, revisadas para ser aptas para todas las edades.</p><p>Voces: voces neuronales de Microsoft (Dalia y Jorge, es-MX; Pernille y Finn, nb-NO; Ava y Andrew, en-US), pregeneradas. La voz noruega pronuncia en bokmål.</p><p>Música: «Fiordo en calma» y «La biblioteca del vikingo», compuestas por código para esta app.</p><p>Ilustraciones: vikingo, oso polar y avatares creados para esta app.</p>`,
+ nn:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.1</p><p>Innhald: setningar frå verkelege situasjonar, kontrollerte for å passe for alle aldrar.</p><p>Stemmer: nevrale stemmer frå Microsoft (Dalia og Jorge, es-MX; Pernille og Finn, nb-NO; Ava og Andrew, en-US). Den norske stemma har bokmålsuttale.</p><p>Musikk: «Roleg fjord» og «Vikingbiblioteket», laga med kode for denne appen.</p><p>Illustrasjonar: vikingen, isbjørnen og avatarane er laga for denne appen.</p>`,
+ en:`<p><b>Aprendiendo español como un Nordvik Marin</b> · beta 0.1.1</p><p>Content: sentences from real situations, checked to be suitable for all ages.</p><p>Voices: Microsoft neural voices (Dalia and Jorge, es-MX; Pernille and Finn, nb-NO; Ava and Andrew, en-US), pre-generated. The Norwegian voice uses Bokmål pronunciation.</p><p>Music: “Calm fjord” and “The viking’s library”, composed with code for this app.</p><p>Illustrations: viking, polar bear and avatars made for this app.</p>`};
 
 // ---------- Arranque ----------
 async function boot(){
